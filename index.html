@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Loan Apps Reviews & Customer Care Directory</title>
+  <meta name="description" content="Find safe RBI registered loan apps. Get official customer care numbers, grievance emails, and safety reviews for all digital lending apps.">
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Safe Loan Apps Directory</h1>
+    <p>Check RBI Registration, Customer Care & Safety Reviews</p>
+  </header>
+
+  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" onkeyup="filterApps()" placeholder="Search for loan app (e.g. Fast Loaner, Credit Mines)...">
+    </div>
+
+    <div class="app-grid" id="appList">
+      
+      <!-- Fast Loaner Card -->
+      <div class="app-card">
+        <h3>Fast Loaner Loan App</h3>
+        <p>Lender: UT Valley Construction. Check safety, 24/7 helpline, and RBI registration details.</p>
+        <div class="card-actions">
+          <a href="fast-loaner/index.html" class="btn-read">Read Review</a>
+          <a href="tel:+917667142217" class="btn-call">Call Now</a>
+        </div>
+      </div>
+
+      <!-- Credit Mines Card -->
+      <div class="app-card">
+        <h3>Credit Mines Loan App</h3>
+        <p>Lender: Mahan Industries. Check safety, 24/7 helpline, and RBI registration details.</p>
+        <div class="card-actions">
+          <a href="credit-mines/index.html" class="btn-read">Read Review</a>
+          <a href="tel:+917667142217" class="btn-call">Call Now</a>
+        </div>
+      </div>
+
+      <!-- Cash King Card -->
+      <div class="app-card">
+        <h3>Cash King Loan App</h3>
+        <p>Lender: XYZ Finance. Check safety, 24/7 helpline, and RBI registration details.</p>
+        <div class="card-actions">
+          <a href="cash-king/index.html" class="btn-read">Read Review</a>
+          <a href="tel:+917667142217" class="btn-call">Call Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function filterApps() {
+      let input = document.getElementById('searchInput').value.toLowerCase();
+      let cards = document.getElementsByClassName('app-card');
+      for (let i = 0; i < cards.length; i++) {
+        let title = cards[i].getElementsByTagName('h3')[0].innerText.toLowerCase();
+        cards[i].style.display = title.includes(input) ? "block" : "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
